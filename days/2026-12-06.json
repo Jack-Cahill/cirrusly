@@ -1,0 +1,141 @@
+{
+  "label": "#49",
+  "date": "2026-12-06",
+  "prev_date": "2026-12-05",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Science",
+      "style": "typed",
+      "text": "What is the name of this animal?",
+      "images": [
+        {
+          "src": "img/q/2026-12-06/science-c1-p013-a-1.webp",
+          "alt": "A museum model of a plump, grey-feathered flightless creature with a big hooked beak"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Dodo Bird",
+            "Dodo"
+          ]
+        }
+      ],
+      "answer": "Dodo Bird"
+    },
+    {
+      "level": 2,
+      "category": "History",
+      "style": "typed",
+      "text": "The first Roman Emperor and the adopted heir of Julius Caesar, this man is known for creating a long period of relative peace and stability across the empire",
+      "parts": [
+        {
+          "accept": [
+            "Augustus",
+            "Octavian",
+            "Augustus Caesar",
+            "Caesar Augustus",
+            "Octavius",
+            "Gaius Octavius"
+          ],
+          "reject": [
+            "Augustine",
+            "Octavia"
+          ]
+        }
+      ],
+      "answer": "Augustus (Octavian)"
+    },
+    {
+      "level": 3,
+      "category": "Geography",
+      "style": "typed",
+      "text": "This European country’s 5 most populated cities include Linz, Salzburg, and Innsbruck",
+      "parts": [
+        {
+          "accept": [
+            "Austria"
+          ],
+          "reject": [
+            "Australia"
+          ]
+        }
+      ],
+      "answer": "Austria"
+    },
+    {
+      "level": 4,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name this 2013 movie starring Ben Stiller: A daydreaming magazine employee goes on a globe-trotting adventure to find a missing photo for the final issue of the publication",
+      "parts": [
+        {
+          "accept": [
+            "The Secret Life of Walter Mitty",
+            "Walter Mitty"
+          ]
+        }
+      ],
+      "answer": "The Secret Life of Walter Mitty"
+    },
+    {
+      "level": 5,
+      "category": "Sports",
+      "style": "typed",
+      "text": "What is the distance (in feet) between bases for a regulation MLB baseball diamond? Within 5 feet accepted",
+      "parts": [
+        {
+          "accept": [
+            "90 feet"
+          ],
+          "range": [
+            85,
+            95
+          ],
+          "units": [
+            "feet",
+            "ft",
+            "foot"
+          ]
+        }
+      ],
+      "answer": "90 feet"
+    },
+    {
+      "level": 6,
+      "category": "Puzzles",
+      "style": "typed",
+      "text": "Solve this rebus puzzle",
+      "example": "rebus",
+      "images": [
+        {
+          "src": "img/q/2026-12-06/puzzles-c2-p012-a-1.webp",
+          "alt": "The text 12SAFETY34: the digits 1 and 2, the word SAFETY, then the digits 3 and 4"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Safety in Numbers"
+          ]
+        }
+      ],
+      "answer": "Safety in Numbers"
+    },
+    {
+      "level": 7,
+      "category": "TV",
+      "style": "typed",
+      "text": "This crime drama from FOX follows the life of an immigrant woman who takes a job as a housekeeper for organized crime to pay for her son’s medical treatment",
+      "parts": [
+        {
+          "accept": [
+            "The Cleaning Lady"
+          ]
+        }
+      ],
+      "answer": "The Cleaning Lady"
+    }
+  ]
+}

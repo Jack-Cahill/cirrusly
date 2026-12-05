@@ -1,0 +1,158 @@
+{
+  "label": "#50",
+  "date": "2026-12-07",
+  "prev_date": "2026-12-06",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Food & Restaurants",
+      "style": "typed",
+      "text": "This fast-food restaurant once sold the popular ‘4 for $4’ meal deal",
+      "parts": [
+        {
+          "accept": [
+            "Wendy’s"
+          ]
+        }
+      ],
+      "answer": "Wendy’s"
+    },
+    {
+      "level": 2,
+      "category": "General Knowledge",
+      "style": "typed",
+      "text": "Name the make (brand) of this sports car",
+      "images": [
+        {
+          "src": "img/q/2026-12-07/general-c2-p004-a-1.webp",
+          "alt": "An orange wedge-shaped supercar with sharp creases and Y-shaped headlights in a concrete hall; its plate is blank"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Lamborghini",
+            "Lambo",
+            "Lamborghini Revuelto",
+            "Lamborghini Aventador",
+            "Lamborghini Huracan",
+            "Lamborghini Urus",
+            "Lamborghini Countach",
+            "Lamborghini Temerario",
+            "Lamborghini Murcielago",
+            "Lamborghini Gallardo",
+            "Lamborghini Diablo",
+            "Lamborghini Sian",
+            "Lambo Revuelto",
+            "Lambo Aventador",
+            "Lambo Huracan",
+            "Lambo Urus",
+            "Lambo Countach",
+            "Lambo Temerario",
+            "Lambo Murcielago",
+            "Lambo Gallardo",
+            "Lambo Diablo",
+            "Lambo Sian"
+          ],
+          "close": [
+            "Revuelto"
+          ],
+          "hint": "Name the make",
+          "extra": true,
+          "makes": [
+            "Lamborghini",
+            "Lambo"
+          ]
+        }
+      ],
+      "answer": "Lamborghini",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-07/general-c2-p004-a-2.webp",
+          "alt": "An orange Lamborghini Revuelto supercar with Y-shaped headlights in a concrete hall"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "category": "Crossword",
+      "style": "typed",
+      "text": "“I don’t care” attitude: A P _ _ _ _",
+      "example": "crossword",
+      "parts": [
+        {
+          "accept": [
+            "APATHY"
+          ],
+          "close": [
+            "ATHY"
+          ],
+          "hint": "Fill in the whole answer"
+        }
+      ],
+      "joined": true,
+      "answer": "APATHY"
+    },
+    {
+      "level": 4,
+      "category": "Sports",
+      "style": "typed",
+      "text": "The Derby della Madonnina is played between Inter Milan and which club?",
+      "parts": [
+        {
+          "accept": [
+            "AC Milan",
+            "Milan",
+            "AC"
+          ]
+        }
+      ],
+      "answer": "AC Milan"
+    },
+    {
+      "level": 5,
+      "category": "TV",
+      "style": "typed",
+      "text": "Téa Leoni stars in this political drama as a former CIA analyst and professor appointed to lead the nation’s diplomacy",
+      "parts": [
+        {
+          "accept": [
+            "Madam Secretary"
+          ]
+        }
+      ],
+      "answer": "Madam Secretary"
+    },
+    {
+      "level": 6,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name this 2011 movie set in 1930s Paris: An orphan living in the walls of a train station attempts to repair his late father’s broken machine with the help of a grumpy toy shop owner",
+      "parts": [
+        {
+          "accept": [
+            "Hugo",
+            "Hugo Cabret"
+          ]
+        }
+      ],
+      "answer": "Hugo"
+    },
+    {
+      "level": 7,
+      "category": "Geography",
+      "style": "typed",
+      "text": "Name the third most populated U.S. city WEST of the Mississippi that begins with the letter ‘D’",
+      "parts": [
+        {
+          "accept": [
+            "Des Moines",
+            "Des Moines, Iowa",
+            "Des Moines IA"
+          ]
+        }
+      ],
+      "answer": "Des Moines, Iowa"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "label": "#48",
+  "date": "2026-12-05",
+  "prev_date": "2026-12-04",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Geography",
+      "style": "typed",
+      "text": "This state’s 15 most populated cities include Fort Wayne, South Bend, and Gary",
+      "parts": [
+        {
+          "accept": [
+            "Indiana",
+            "IN"
+          ]
+        }
+      ],
+      "answer": "Indiana"
+    },
+    {
+      "level": 2,
+      "category": "TV",
+      "style": "typed",
+      "text": "What TV series features an ensemble cast including Rob Lowe and Allison Janney, and focuses on the daily lives and struggles of the President’s top advisors?",
+      "parts": [
+        {
+          "accept": [
+            "The West Wing"
+          ],
+          "reject": [
+            "The East Wing",
+            "The E. Wing"
+          ]
+        }
+      ],
+      "answer": "The West Wing"
+    },
+    {
+      "level": 3,
+      "category": "Sports",
+      "style": "typed",
+      "text": "The Denver Broncos defeated what team in Super Bowl 50?",
+      "parts": [
+        {
+          "accept": [
+            "Carolina Panthers",
+            "Panthers",
+            "Carolina"
+          ]
+        }
+      ],
+      "answer": "Carolina Panthers"
+    },
+    {
+      "level": 4,
+      "category": "Crossword",
+      "style": "typed",
+      "text": "Most of Nebraska: F _ R _ _ A _ D",
+      "example": "crossword",
+      "parts": [
+        {
+          "accept": [
+            "FARMLAND"
+          ],
+          "reject": [
+            "FARMHAND"
+          ],
+          "close": [
+            "AMLN"
+          ],
+          "hint": "Fill in the whole answer"
+        }
+      ],
+      "joined": true,
+      "answer": "FARMLAND"
+    },
+    {
+      "level": 5,
+      "category": "Toys & Games",
+      "style": "typed",
+      "text": "First released in 2003 by Disney, this multiplayer online role-playing game had users fighting robots known as “Cogs” which were attempting to make the area more boring and corporate",
+      "parts": [
+        {
+          "accept": [
+            "Toontown",
+            "Toontown Online",
+            "Disney's Toontown Online"
+          ]
+        }
+      ],
+      "answer": "Toontown (Toontown Online)"
+    },
+    {
+      "level": 6,
+      "category": "Brands & Logos",
+      "style": "multi",
+      "text": "Identify these two logos",
+      "images": [
+        {
+          "src": "img/q/2026-12-05/brands-c2-p020-a-1.webp",
+          "alt": "A navy rectangle with a white block and a red block across its middle"
+        },
+        {
+          "src": "img/q/2026-12-05/brands-c2-p020-a-2.webp",
+          "alt": "A cartoon peanut in a top hat and monocle, tipping his hat and holding a cane"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Tommy Hilfiger",
+            "Hilfiger"
+          ]
+        },
+        {
+          "accept": [
+            "Planters"
+          ]
+        }
+      ],
+      "order": "fixed",
+      "answer": "Tommy Hilfiger & Planters",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-05/brands-c2-p020-a-3.webp",
+          "alt": "The Tommy Hilfiger flag logo"
+        },
+        {
+          "src": "img/q/2026-12-05/brands-c2-p020-a-4.webp",
+          "alt": "A tub of Planters salted peanuts with Mr. Peanut"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name this 2021 movie starring Andrew Garfield: aspiring composer navigates love and friendship in New York City",
+      "parts": [
+        {
+          "accept": [
+            "Tick Tick Boom"
+          ]
+        }
+      ],
+      "answer": "Tick Tick Boom"
+    }
+  ]
+}

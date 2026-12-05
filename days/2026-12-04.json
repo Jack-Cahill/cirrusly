@@ -1,0 +1,185 @@
+{
+  "label": "#47",
+  "date": "2026-12-04",
+  "prev_date": "2026-12-03",
+  "questions": [
+    {
+      "level": 1,
+      "category": "TV",
+      "style": "typed",
+      "text": "This game show was originally hosted by Howie Mandel and included a mysterious character known as “The Banker”",
+      "parts": [
+        {
+          "accept": [
+            "Deal or No Deal"
+          ]
+        }
+      ],
+      "answer": "Deal or No Deal"
+    },
+    {
+      "level": 2,
+      "category": "Geography",
+      "style": "typed",
+      "text": "Name the country based on these images",
+      "images": [
+        {
+          "src": "img/q/2026-12-04/geography-c2-p021-a-1.webp",
+          "alt": "Climbers in orange and red down suits roped up a steep snowy rock ridge toward a summit"
+        },
+        {
+          "src": "img/q/2026-12-04/geography-c2-p021-a-2.webp",
+          "alt": "White stupa dome with a gilded spire, strung with rows of colourful prayer flags",
+          "credit": {
+            "title": "Boudhanath and its Prayer flags (17852004511).jpg",
+            "author": "Jorge Láscar",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Boudhanath_and_its_Prayer_flags_(17852004511).jpg",
+            "licence": "CC BY 2.0",
+            "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+            "changes": "Resized"
+          }
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Nepal"
+          ],
+          "close": [
+            "Mount Everest",
+            "Mt. Everest",
+            "Everest",
+            "Kathmandu",
+            "Boudhanath"
+          ],
+          "hint": "Name the country"
+        }
+      ],
+      "answer": "Nepal"
+    },
+    {
+      "level": 3,
+      "category": "Food & Restaurants",
+      "style": "typed",
+      "text": "Founded in New York, this Japanese-inspired restaurant chain is known for its teppanyaki-style cooking, where chefs prepare meals directly at the grills in front of you",
+      "parts": [
+        {
+          "accept": [
+            "Benihana"
+          ]
+        }
+      ],
+      "answer": "Benihana"
+    },
+    {
+      "level": 4,
+      "category": "Art & Lit",
+      "style": "typed",
+      "text": "What is the name of this children’s book?",
+      "images": [
+        {
+          "src": "img/q/2026-12-04/art-c2-p002-a-1.webp",
+          "alt": "A book cover with its title removed: a cut-paper palm tree with two coconuts on orange, in a pink dotted frame"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Chicka Chicka Boom Boom"
+          ],
+          "close": [
+            "Chicka Chicka"
+          ]
+        }
+      ],
+      "answer": "Chicka Chicka Boom Boom",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-04/art-c2-p002-a-2.webp",
+          "alt": "The cover of Chicka Chicka Boom Boom"
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "category": "Retail & Fashion",
+      "style": "typed",
+      "text": "This paint company operates thousands of stores nationwide and uses the slogan “Cover the World”",
+      "parts": [
+        {
+          "accept": [
+            "Sherwin-Williams"
+          ]
+        }
+      ],
+      "answer": "Sherwin-Williams"
+    },
+    {
+      "level": 6,
+      "category": "Sports",
+      "style": "typed",
+      "text": "This American golfer won 3 major championships between 2017 and 2018, but left the tour to join LIV in 2022",
+      "parts": [
+        {
+          "accept": [
+            "Brooks Koepka",
+            "Koepka"
+          ],
+          "close": [
+            "Brooks"
+          ],
+          "hint": "Give the full name"
+        }
+      ],
+      "answer": "Brooks Koepka",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-04/sports-c3-p009-b-1.webp",
+          "alt": "Brooks Koepka smiling in a black cap and black shirt"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "category": "News & Celebs",
+      "style": "multi",
+      "text": "Identify the two celebrities mashed-up in this image",
+      "images": [
+        {
+          "src": "img/q/2026-12-04/celebs-c2-p003-d-1.webp",
+          "alt": "A blended face: a young woman's dark eyes and brows on a woman with wavy blonde hair"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Scarlett Johansson",
+            "Johansson"
+          ],
+          "close": [
+            "Scarlett"
+          ],
+          "hint": "Give the full name"
+        },
+        {
+          "accept": [
+            "Jenna Ortega",
+            "Ortega"
+          ]
+        }
+      ],
+      "order": "any",
+      "answer": "Scarlett Johansson & Jenna Ortega",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-04/celebs-c2-p003-d-2.webp",
+          "alt": "Scarlett Johansson with wavy blonde hair and coral lipstick"
+        },
+        {
+          "src": "img/q/2026-12-04/celebs-c2-p003-d-3.webp",
+          "alt": "Jenna Ortega with long dark hair and star hair clips"
+        }
+      ]
+    }
+  ]
+}
