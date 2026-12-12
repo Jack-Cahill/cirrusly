@@ -1,0 +1,177 @@
+{
+  "label": "#57",
+  "date": "2026-12-14",
+  "prev_date": "2026-12-13",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Technology",
+      "style": "typed",
+      "text": "Apple was founded by two Steves. Jobs and who else?",
+      "parts": [
+        {
+          "accept": [
+            "Wozniak",
+            "Steve Wozniak",
+            "Stephen Wozniak",
+            "Woz"
+          ]
+        }
+      ],
+      "answer": "Wozniak"
+    },
+    {
+      "level": 2,
+      "category": "TV",
+      "style": "typed",
+      "text": "Name the TV series based on its cast: Ellen Pompeo, Patrick Dempsey, and Sandra Oh",
+      "parts": [
+        {
+          "accept": [
+            "Grey’s Anatomy",
+            "Grey’s"
+          ]
+        }
+      ],
+      "answer": "Grey’s Anatomy"
+    },
+    {
+      "level": 3,
+      "category": "Retail & Fashion",
+      "style": "typed",
+      "text": "This major retailer dropped its slogan “At the corner of happy & healthy” in 2017",
+      "parts": [
+        {
+          "accept": [
+            "Walgreens"
+          ]
+        }
+      ],
+      "answer": "Walgreens"
+    },
+    {
+      "level": 4,
+      "category": "Crossword",
+      "style": "typed",
+      "text": "Put a cap on: _ I _ I _",
+      "example": "crossword",
+      "parts": [
+        {
+          "accept": [
+            "LIMIT"
+          ],
+          "close": [
+            "LMT"
+          ],
+          "hint": "Fill in the whole answer"
+        }
+      ],
+      "joined": true,
+      "answer": "LIMIT"
+    },
+    {
+      "level": 5,
+      "category": "Geography",
+      "style": "multi",
+      "text": "Identify the following countries based on their flags",
+      "images": [
+        {
+          "src": "img/q/2026-12-14/geography-c2-p026-a-1.webp",
+          "alt": "A flag of two stacked red pennants edged in blue, with a white moon above and a white sun below"
+        },
+        {
+          "src": "img/q/2026-12-14/geography-c2-p026-a-2.webp",
+          "alt": "A flag of a wide yellow band over blue and red, with a condor perched on a crest in the middle"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Nepal"
+          ]
+        },
+        {
+          "accept": [
+            "Ecuador"
+          ]
+        }
+      ],
+      "order": "fixed",
+      "answer": "Nepal & Ecuador"
+    },
+    {
+      "level": 6,
+      "category": "Toys & Games",
+      "style": "typed",
+      "text": "Developed by Jagex in 2001, this online role-playing game takes place in the world of Gielinor with each region offering different types of monsters, resources, and quests",
+      "parts": [
+        {
+          "accept": [
+            "RuneScape",
+            "Old School RuneScape",
+            "OSRS",
+            "RuneScape 3",
+            "RS3"
+          ]
+        }
+      ],
+      "answer": "RuneScape"
+    },
+    {
+      "level": 7,
+      "category": "Sports",
+      "style": "multi",
+      "text": "Identify these three colleges based on their team’s logos",
+      "images": [
+        {
+          "src": "img/q/2026-12-14/sports-c2-p027-b-1.webp",
+          "alt": "An orange block letter S outlined in navy"
+        },
+        {
+          "src": "img/q/2026-12-14/sports-c2-p027-b-2.webp",
+          "alt": "A black hawk's head outlined in gold, facing right"
+        },
+        {
+          "src": "img/q/2026-12-14/sports-c2-p027-b-3.webp",
+          "alt": "A white letter Y on a blue oval"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Syracuse",
+            "Syracuse Orange",
+            "Syracuse University",
+            "Cuse",
+            "Syracuse Orangemen",
+            "Orangemen"
+          ]
+        },
+        {
+          "accept": [
+            "Iowa",
+            "Iowa Hawkeyes",
+            "Hawkeyes",
+            "University of Iowa",
+            "U of Iowa",
+            "UIowa"
+          ]
+        },
+        {
+          "accept": [
+            "BYU",
+            "Brigham Young",
+            "Brigham Young University",
+            "BYU Cougars",
+            "Brigham Young Cougars"
+          ],
+          "reject": [
+            "Cougars"
+          ]
+        }
+      ],
+      "order": "fixed",
+      "answer": "Syracuse, Iowa, and BYU"
+    }
+  ]
+}

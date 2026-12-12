@@ -1,0 +1,164 @@
+{
+  "label": "#55",
+  "date": "2026-12-12",
+  "prev_date": "2026-12-11",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Art & Lit",
+      "style": "typed",
+      "text": "Identify the name of this painting",
+      "images": [
+        {
+          "src": "img/q/2026-12-12/art-c2-p013-a-1.webp",
+          "alt": "A painting of a figure on a bridge clutching its face, mouth wide open, under a swirling orange sky"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "The Scream"
+          ]
+        }
+      ],
+      "answer": "The Scream"
+    },
+    {
+      "level": 2,
+      "category": "TV",
+      "style": "typed",
+      "text": "Name this comedy TV series based on its cast: Joel McHale, Alison Brie, and Chevy Chase",
+      "parts": [
+        {
+          "accept": [
+            "Community"
+          ]
+        }
+      ],
+      "answer": "Community"
+    },
+    {
+      "level": 3,
+      "category": "News & Celebs",
+      "style": "typed",
+      "text": "In 2004, this state became the first to legalize same-sex marriage",
+      "parts": [
+        {
+          "accept": [
+            "Massachusetts",
+            "Mass"
+          ]
+        }
+      ],
+      "answer": "Massachusetts"
+    },
+    {
+      "level": 4,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name this 2001 movie: A thirty-something woman decides to take control of her life by writing it all down, including a love triangle between her charming boss and a standoffish lawyer",
+      "parts": [
+        {
+          "accept": [
+            "Bridget Jones’s Diary",
+            "Bridget Jones"
+          ],
+          "reject": [
+            "Bridget Jones’s Baby"
+          ]
+        }
+      ],
+      "answer": "Bridget Jones’s Diary"
+    },
+    {
+      "level": 5,
+      "category": "Geography",
+      "style": "typed",
+      "text": "Name this river",
+      "images": [
+        {
+          "src": "img/q/2026-12-12/geography-c3-p028-b-1.webp",
+          "alt": "A map of China with a blue line from the far west past Chongqing and Yichang to Shanghai"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Yangtze",
+            "Yangtze River",
+            "Yangzi",
+            "Chang Jiang",
+            "Changjiang"
+          ]
+        }
+      ],
+      "answer": "Yangtze",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-12/geography-c3-p028-b-2.webp",
+          "alt": "A map of the Yangtze River across China, from the far west to Shanghai"
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "category": "Brands & Logos",
+      "style": "multi",
+      "text": "Identify these two brands based off their logos",
+      "images": [
+        {
+          "src": "img/q/2026-12-12/brands-c2-p010-b-1.webp",
+          "alt": "A yellow line drawing of a woman with a fruit basket on her head, in a blank blue oval with a yellow ring"
+        },
+        {
+          "src": "img/q/2026-12-12/brands-c2-p010-b-2.webp",
+          "alt": "A blue slanted bar above a white and red slanted shape, like a tilted wing"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Chiquita",
+            "Chiquita Banana"
+          ]
+        },
+        {
+          "accept": [
+            "American Airlines",
+            "American"
+          ]
+        }
+      ],
+      "order": "fixed",
+      "answer": "Chiquita and American Airlines",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-12/brands-c2-p010-b-3.webp",
+          "alt": "The Chiquita logo: a woman with a fruit basket on her head above the name, in a blue oval"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Name the NBA team based on their 2024-25 players: Trey Murphy III, CJ McCollum, and Dejounte Murray",
+      "parts": [
+        {
+          "accept": [
+            "New Orleans Pelicans",
+            "Pelicans",
+            "New Orleans"
+          ]
+        }
+      ],
+      "answer": "New Orleans Pelicans",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-12/sports-c3-p012-b-1.webp",
+          "alt": "Dejounte Murray dribbling in a navy New Orleans Pelicans jersey"
+        }
+      ]
+    }
+  ]
+}

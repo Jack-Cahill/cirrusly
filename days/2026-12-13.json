@@ -1,0 +1,140 @@
+{
+  "label": "#56",
+  "date": "2026-12-13",
+  "prev_date": "2026-12-12",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name the movie based on its lead cast: Leonardo DiCaprio, Matt Damon, Mark Wahlberg and Jack Nicholson",
+      "parts": [
+        {
+          "accept": [
+            "The Departed"
+          ]
+        }
+      ],
+      "answer": "The Departed"
+    },
+    {
+      "level": 2,
+      "category": "Geography",
+      "style": "typed",
+      "text": "This state’s 10 most populated cities include Athens, Columbus, and Augusta",
+      "parts": [
+        {
+          "accept": [
+            "Georgia",
+            "GA"
+          ]
+        }
+      ],
+      "answer": "Georgia"
+    },
+    {
+      "level": 3,
+      "category": "Science",
+      "style": "multi",
+      "text": "Identify these two elements: Si, F",
+      "parts": [
+        {
+          "label": "Si",
+          "accept": [
+            "Silicon"
+          ]
+        },
+        {
+          "label": "F",
+          "accept": [
+            "Fluorine"
+          ],
+          "reject": [
+            "Chlorine"
+          ]
+        }
+      ],
+      "order": "fixed",
+      "answer": "Silicon and Fluorine"
+    },
+    {
+      "level": 4,
+      "category": "Language",
+      "style": "multi",
+      "text": "Translate these three Spanish vocab words: Enero, Hijo, Cabeza",
+      "parts": [
+        {
+          "label": "Enero",
+          "accept": [
+            "January",
+            "Jan"
+          ]
+        },
+        {
+          "label": "Hijo",
+          "accept": [
+            "Son",
+            "Child"
+          ]
+        },
+        {
+          "label": "Cabeza",
+          "accept": [
+            "Head"
+          ]
+        }
+      ],
+      "order": "fixed",
+      "answer": "January, Son, Head"
+    },
+    {
+      "level": 5,
+      "category": "History",
+      "style": "typed",
+      "text": "These public city spaces in ancient Rome were used for public meetings, law courts, and markets",
+      "parts": [
+        {
+          "accept": [
+            "Forum",
+            "Fora",
+            "Roman Forum",
+            "Forum Romanum"
+          ]
+        }
+      ],
+      "answer": "Forum"
+    },
+    {
+      "level": 6,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Name the NBA player whose career went: Clippers → Pistons → Nets → Celtics",
+      "parts": [
+        {
+          "accept": [
+            "Blake Griffin",
+            "Griffin"
+          ]
+        }
+      ],
+      "answer": "Blake Griffin"
+    },
+    {
+      "level": 7,
+      "category": "Food & Restaurants",
+      "style": "typed",
+      "text": "Featured in a 2023 Super Bowl commercial, this snack comes in cinnamon crunch, spicy queso, and white cheddar variations",
+      "parts": [
+        {
+          "accept": [
+            "PopCorners"
+          ],
+          "reject": [
+            "Popcorn"
+          ]
+        }
+      ],
+      "answer": "PopCorners"
+    }
+  ]
+}

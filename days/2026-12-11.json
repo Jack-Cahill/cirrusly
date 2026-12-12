@@ -1,0 +1,135 @@
+{
+  "label": "#54",
+  "date": "2026-12-11",
+  "prev_date": "2026-12-10",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name this 1975 comedy movie: King Arthur and his knights go on a hilarious quest for a Christian Artifact",
+      "parts": [
+        {
+          "accept": [
+            "Monty Python and the Holy Grail",
+            "Monty Python Holy Grail",
+            "Holy Grail"
+          ],
+          "close": [
+            "Monty Python"
+          ],
+          "hint": "Which Monty Python film?"
+        }
+      ],
+      "answer": "Monty Python and the Holy Grail"
+    },
+    {
+      "level": 2,
+      "category": "Geography",
+      "style": "typed",
+      "text": "This geographical feature, the Galapagos being one, is defined as an expanse of water with many scattered islands",
+      "parts": [
+        {
+          "accept": [
+            "Archipelago"
+          ]
+        }
+      ],
+      "answer": "Archipelago"
+    },
+    {
+      "level": 3,
+      "category": "General Knowledge",
+      "style": "typed",
+      "text": "In what American city would you find the airport code ORD?",
+      "parts": [
+        {
+          "accept": [
+            "Chicago",
+            "Chicago Illinois",
+            "Chicago IL",
+            "Chicago O'Hare"
+          ],
+          "close": [
+            "O'Hare",
+            "O'Hare Airport",
+            "Illinois"
+          ],
+          "hint": "Name the city"
+        }
+      ],
+      "answer": "Chicago (O'Hare)"
+    },
+    {
+      "level": 4,
+      "category": "Crossword",
+      "style": "typed",
+      "text": "Land measure: _ C R _ _ G _",
+      "example": "crossword",
+      "parts": [
+        {
+          "accept": [
+            "ACREAGE"
+          ],
+          "close": [
+            "AEAE"
+          ],
+          "hint": "Fill in the whole answer"
+        }
+      ],
+      "joined": true,
+      "answer": "ACREAGE"
+    },
+    {
+      "level": 5,
+      "category": "TV",
+      "style": "typed",
+      "text": "This thriller-drama series from Showtime chronicles a high school soccer team's harrowing fight for survival in the wilderness after a devastating plane crash",
+      "parts": [
+        {
+          "accept": [
+            "Yellowjackets"
+          ]
+        }
+      ],
+      "answer": "Yellowjackets"
+    },
+    {
+      "level": 6,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Name the NBA team based on their 2025-26 players: DeMar DeRozan, Zach LaVine, and Malik Monk",
+      "parts": [
+        {
+          "accept": [
+            "Sacramento Kings",
+            "Kings",
+            "Sacramento"
+          ]
+        }
+      ],
+      "answer": "Sacramento Kings"
+    },
+    {
+      "level": 7,
+      "category": "Puzzles",
+      "style": "typed",
+      "text": "Solve this rebus puzzle",
+      "example": "rebus",
+      "images": [
+        {
+          "src": "img/q/2026-12-11/puzzles-c1-p007-a-1.webp",
+          "alt": "A white capital S directly above a capital G, against dark green"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Song"
+          ]
+        }
+      ],
+      "answer": "Song"
+    }
+  ]
+}
