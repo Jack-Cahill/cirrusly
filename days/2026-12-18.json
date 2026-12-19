@@ -1,0 +1,138 @@
+{
+  "label": "#61",
+  "date": "2026-12-18",
+  "prev_date": "2026-12-17",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Retail & Fashion",
+      "style": "typed",
+      "text": "Identify the designer brand based on its products",
+      "images": [
+        {
+          "src": "img/q/2026-12-18/retail-c1-p012-a-1.webp",
+          "alt": "A brown tote bag patterned with tan flowers and diamond shapes, its lettering blurred out"
+        },
+        {
+          "src": "img/q/2026-12-18/retail-c1-p012-a-2.webp",
+          "alt": "A black high-heeled sandal with a sparkling strap across the foot"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Louis Vuitton",
+            "LV",
+            "Vuitton"
+          ]
+        }
+      ],
+      "answer": "Louis Vuitton"
+    },
+    {
+      "level": 2,
+      "category": "TV",
+      "style": "typed",
+      "text": "Name this reality competition TV show based on its past contestants: Ozzy, Parvati, and Boston Rob",
+      "parts": [
+        {
+          "accept": [
+            "Survivor"
+          ],
+          "reject": [
+            "Survivorman"
+          ]
+        }
+      ],
+      "answer": "Survivor"
+    },
+    {
+      "level": 3,
+      "category": "Language",
+      "style": "typed",
+      "text": "This Spanish-speaking country’s name derives from the Latin word for silver",
+      "parts": [
+        {
+          "accept": [
+            "Argentina"
+          ]
+        }
+      ],
+      "answer": "Argentina"
+    },
+    {
+      "level": 4,
+      "category": "Toys & Games",
+      "style": "typed",
+      "text": "In this classic word-based board game, players attempt to discover as many words as possible from a grid of lettered dice within a set time limit",
+      "parts": [
+        {
+          "accept": [
+            "Boggle"
+          ]
+        }
+      ],
+      "answer": "Boggle"
+    },
+    {
+      "level": 5,
+      "category": "Geography",
+      "style": "typed",
+      "text": "Name the most populated city in Europe (excluding Russia) that begins with the letter ‘A’",
+      "parts": [
+        {
+          "accept": [
+            "Amsterdam",
+            "Amsterdam, Netherlands"
+          ]
+        }
+      ],
+      "answer": "Amsterdam (Netherlands)"
+    },
+    {
+      "level": 6,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Since 2013, this college basketball program has been the most successful in the Big 12, winning more than half the regular season titles",
+      "parts": [
+        {
+          "accept": [
+            "Kansas",
+            "Kansas Jayhawks",
+            "Jayhawks",
+            "KU",
+            "University of Kansas",
+            "Kansas University",
+            "Kansas U",
+            "U of Kansas"
+          ],
+          "reject": [
+            "Arkansas"
+          ]
+        }
+      ],
+      "answer": "Kansas"
+    },
+    {
+      "level": 7,
+      "category": "Mashup",
+      "style": "typed",
+      "text": "Name Mashup: Female racecar driver who played the character “McDreamy”",
+      "example": "name",
+      "parts": [
+        {
+          "accept": [
+            "Danica Patrick Dempsey",
+            "Danica Patrick Patrick Dempsey"
+          ],
+          "close": [
+            "Danica Patrick",
+            "Patrick Dempsey"
+          ],
+          "hint": "Mash both names together"
+        }
+      ],
+      "answer": "Danica Patrick Dempsey"
+    }
+  ]
+}

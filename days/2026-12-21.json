@@ -1,0 +1,160 @@
+{
+  "label": "#64",
+  "date": "2026-12-21",
+  "prev_date": "2026-12-20",
+  "questions": [
+    {
+      "level": 1,
+      "category": "TV",
+      "style": "typed",
+      "text": "What TV series had contestants navigate obstacles such as the big balls, sucker punch wall, and dizzy dummy?",
+      "parts": [
+        {
+          "accept": [
+            "Wipeout",
+            "Total Wipeout"
+          ]
+        }
+      ],
+      "answer": "Wipeout"
+    },
+    {
+      "level": 2,
+      "category": "Religion & Culture",
+      "style": "typed",
+      "text": "This collection of ancient Jewish manuscripts found in the Qumran Caves includes the earliest known manuscripts of most books of the Hebrew Bible",
+      "parts": [
+        {
+          "accept": [
+            "The Dead Sea Scrolls",
+            "Qumran Scrolls",
+            "Dead Sea"
+          ]
+        }
+      ],
+      "answer": "The Dead Sea Scrolls"
+    },
+    {
+      "level": 3,
+      "category": "Geography",
+      "style": "typed",
+      "text": "This landlocked country shares its borders with Thailand and Vietnam",
+      "parts": [
+        {
+          "accept": [
+            "Laos"
+          ]
+        }
+      ],
+      "answer": "Laos"
+    },
+    {
+      "level": 4,
+      "category": "Crossword",
+      "style": "typed",
+      "text": "Uninterrupted period of success: _ O T _ _ R _ _ K",
+      "example": "crossword",
+      "parts": [
+        {
+          "accept": [
+            "HOTSTREAK",
+            "HOT STREAK"
+          ],
+          "close": [
+            "HSTEA"
+          ],
+          "hint": "Fill in the whole answer"
+        }
+      ],
+      "joined": true,
+      "answer": "HOTSTREAK"
+    },
+    {
+      "level": 5,
+      "category": "Puzzles",
+      "style": "typed",
+      "text": "Solve this rebus puzzle",
+      "example": "rebus",
+      "images": [
+        {
+          "src": "img/q/2026-12-21/puzzles-c2-p008-a-1.webp",
+          "alt": "The word COLD across the top, with the word COMING spelled vertically from its C"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Coming Down with a Cold",
+            "Come Down with a Cold"
+          ],
+          "close": [
+            "Down with a Cold"
+          ],
+          "hint": "Add the missing first word"
+        }
+      ],
+      "answer": "Coming Down with a Cold"
+    },
+    {
+      "level": 6,
+      "category": "Brands & Logos",
+      "style": "multi",
+      "text": "Identify these two grocery store brands",
+      "images": [
+        {
+          "src": "img/q/2026-12-21/brands-c2-p017-a-1.webp",
+          "alt": "A white bag of Milano milk chocolate cookies with a small red building under a blank red banner"
+        },
+        {
+          "src": "img/q/2026-12-21/brands-c2-p017-a-2.webp",
+          "alt": "A green and blue carton of pineapple-flavoured water with palm trees, its brand name removed"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Pepperidge Farm"
+          ]
+        },
+        {
+          "accept": [
+            "Vita Coco"
+          ]
+        }
+      ],
+      "order": "fixed",
+      "answer": "Pepperidge Farm & Vita Coco",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-21/brands-c2-p017-a-3.webp",
+          "alt": "A bag of Pepperidge Farm Milano milk chocolate cookies"
+        },
+        {
+          "src": "img/q/2026-12-21/brands-c2-p017-a-4.webp",
+          "alt": "A carton of Vita Coco pineapple coconut water"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Name the NBA team based on their 2025-26 players: Josh Giddey, Isaac Okoro, Matas Buzelis",
+      "parts": [
+        {
+          "accept": [
+            "Chicago Bulls",
+            "Bulls",
+            "Chicago"
+          ],
+          "reject": [
+            "Bills",
+            "Bucks",
+            "Chicago Bears"
+          ]
+        }
+      ],
+      "answer": "Chicago Bulls"
+    }
+  ]
+}

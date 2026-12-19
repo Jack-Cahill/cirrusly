@@ -1,0 +1,159 @@
+{
+  "label": "#62",
+  "date": "2026-12-19",
+  "prev_date": "2026-12-18",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Movies",
+      "style": "typed",
+      "text": "In which movie series does 'Quantum of Solace' serve as a subtitle?",
+      "parts": [
+        {
+          "accept": [
+            "James Bond",
+            "Bond",
+            "007",
+            "James Bond 007"
+          ]
+        }
+      ],
+      "answer": "James Bond"
+    },
+    {
+      "level": 2,
+      "category": "Geography",
+      "style": "typed",
+      "text": "This Czech capital city is located about 150 miles northwest of Vienna",
+      "parts": [
+        {
+          "accept": [
+            "Prague",
+            "Praha"
+          ]
+        }
+      ],
+      "answer": "Prague",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-19/geography-c3-p020-c-1.webp",
+          "alt": "A map of Czechia with its capital, Prague, starred"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Name the NFC team based on their 2025-26 players: Justin Jefferson, Jordan Addison, and T.J. Hockenson",
+      "parts": [
+        {
+          "accept": [
+            "Minnesota Vikings",
+            "Vikings",
+            "Minnesota"
+          ]
+        }
+      ],
+      "answer": "Minnesota Vikings"
+    },
+    {
+      "level": 4,
+      "category": "General Knowledge",
+      "style": "typed",
+      "text": "This cocktail typically includes vodka, tequila, light rum, triple sec, gin, and a splash of cola",
+      "parts": [
+        {
+          "accept": [
+            "Long Island Iced Tea",
+            "Long Island"
+          ]
+        }
+      ],
+      "answer": "Long Island Iced Tea"
+    },
+    {
+      "level": 5,
+      "category": "Technology",
+      "style": "typed",
+      "text": "Name this video game console",
+      "images": [
+        {
+          "src": "img/q/2026-12-19/technology-c1-p013-a-1.webp",
+          "alt": "A white games console with a round lid and a controller with a small screen, its logos removed"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "(Sega) Dreamcast",
+            "Sega Dreamcast",
+            "Dreamcast"
+          ],
+          "close": [
+            "Sega"
+          ],
+          "hint": "Name the model"
+        }
+      ],
+      "answer": "(Sega) Dreamcast",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-19/technology-c1-p013-a-2.webp",
+          "alt": "The Sega Dreamcast and its controller, logos showing"
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "category": "History",
+      "style": "match",
+      "text": "Identify whether these people died in a plane crash or overdose",
+      "groups": [
+        "Plane crash",
+        "Overdose"
+      ],
+      "items": [
+        {
+          "text": "John Denver",
+          "group": 0
+        },
+        {
+          "text": "Janis Joplin",
+          "group": 1
+        },
+        {
+          "text": "Aaliyah",
+          "group": 0
+        }
+      ],
+      "answer": "Plane crash: John Denver and Aaliyah — Overdose: Janis Joplin"
+    },
+    {
+      "level": 7,
+      "category": "Food & Restaurants",
+      "style": "typed",
+      "text": "What is the name of this candy?",
+      "images": [
+        {
+          "src": "img/q/2026-12-19/food-c2-p010-a-1.webp",
+          "alt": "A yellow vanilla candy wrapper showing only a big blue letter C, and a chocolate-coated bar snapped in two"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Charleston Chew"
+          ]
+        }
+      ],
+      "answer": "Charleston Chew",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-19/food-c2-p010-a-2.webp",
+          "alt": "A Charleston Chew vanilla bar in its yellow wrapper, the bar snapped in two"
+        }
+      ]
+    }
+  ]
+}

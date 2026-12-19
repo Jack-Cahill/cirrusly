@@ -1,0 +1,167 @@
+{
+  "label": "#63",
+  "date": "2026-12-20",
+  "prev_date": "2026-12-19",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Art & Lit",
+      "style": "typed",
+      "text": "Identify the artist who created this piece",
+      "images": [
+        {
+          "src": "img/q/2026-12-20/art-c1-p001-a-1.webp",
+          "alt": "A painting of a green footbridge over a pond of water lilies"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Claude Monet",
+            "Monet",
+            "Oscar-Claude Monet"
+          ],
+          "reject": [
+            "Manet"
+          ],
+          "close": [
+            "Claude"
+          ],
+          "hint": "Give the full name"
+        }
+      ],
+      "answer": "Claude Monet"
+    },
+    {
+      "level": 2,
+      "category": "TV",
+      "style": "typed",
+      "text": "Name this HBO series based on its cast: Michael Imperioli, Edie Falco, and Jamie-Lynn Sigler",
+      "parts": [
+        {
+          "accept": [
+            "The Sopranos"
+          ]
+        }
+      ],
+      "answer": "The Sopranos"
+    },
+    {
+      "level": 3,
+      "category": "Science",
+      "style": "typed",
+      "text": "According to the International System of Units (SI), what unit are stress and atmospheric pressure measured in? (symbol: Pa)",
+      "parts": [
+        {
+          "accept": [
+            "Pascals",
+            "Newtons per square meter",
+            "Newtons per square metre",
+            "N/m²",
+            "N/m2"
+          ]
+        }
+      ],
+      "answer": "Pascals"
+    },
+    {
+      "level": 4,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name this 2008 movie starring Jeremy Renner & Anthony Mackie: This drama follows an elite Army bomb squad unit as they navigate the intense pressure of the Iraq war",
+      "parts": [
+        {
+          "accept": [
+            "The Hurt Locker"
+          ]
+        }
+      ],
+      "answer": "The Hurt Locker"
+    },
+    {
+      "level": 5,
+      "category": "Geography",
+      "style": "typed",
+      "text": "This country is the largest in Africa by landmass",
+      "parts": [
+        {
+          "accept": [
+            "Algeria"
+          ],
+          "reject": [
+            "Nigeria"
+          ]
+        }
+      ],
+      "answer": "Algeria"
+    },
+    {
+      "level": 6,
+      "category": "Sports",
+      "style": "typed",
+      "text": "This quarterback from Oregon won the Heisman in 2014 after passing for 38 touchdowns and running for 14",
+      "parts": [
+        {
+          "accept": [
+            "Marcus Mariota",
+            "Mariota"
+          ]
+        }
+      ],
+      "answer": "Marcus Mariota",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-20/sports-c3-p004-a-1.webp",
+          "alt": "Marcus Mariota in a flower lei kissing the Heisman Trophy"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "category": "News & Celebs",
+      "style": "multi",
+      "text": "Identify these three celebrities",
+      "images": [
+        {
+          "src": "img/q/2026-12-20/celebs-c1-p001-a-1.webp",
+          "alt": "A smiling woman with long wavy brown hair and sparkling drop earrings"
+        },
+        {
+          "src": "img/q/2026-12-20/celebs-c1-p001-a-2.webp",
+          "alt": "A young man with a dark quiff, stubble and a nose ring, in a pink jacket"
+        },
+        {
+          "src": "img/q/2026-12-20/celebs-c1-p001-a-3.webp",
+          "alt": "A smiling woman with a long side braid and a hoop earring, in a striped top"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Tina Fey",
+            "Fey"
+          ]
+        },
+        {
+          "accept": [
+            "Zayn Malik",
+            "Zayn",
+            "Malik"
+          ]
+        },
+        {
+          "accept": [
+            "Quinta Brunson",
+            "Brunson"
+          ],
+          "close": [
+            "Quinta"
+          ],
+          "hint": "Give the full name"
+        }
+      ],
+      "order": "fixed",
+      "answer": "Tina Fey, Zayn Malik, Quinta Brunson"
+    }
+  ]
+}
