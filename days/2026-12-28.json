@@ -1,0 +1,166 @@
+{
+  "label": "#71",
+  "date": "2026-12-28",
+  "prev_date": "2026-12-27",
+  "questions": [
+    {
+      "level": 1,
+      "category": "News & Celebs",
+      "style": "typed",
+      "text": "In 2021, a judge ended this pop star’s 13-year conservatorship, which her father had controlled since 2008",
+      "parts": [
+        {
+          "accept": [
+            "Britney Spears",
+            "Spears",
+            "Britney"
+          ]
+        }
+      ],
+      "answer": "Britney Spears"
+    },
+    {
+      "level": 2,
+      "category": "TV",
+      "style": "typed",
+      "text": "Name this TV drama based on its characters: June Osborne, Commander Waterford, and Ofwarren",
+      "parts": [
+        {
+          "accept": [
+            "The Handmaid's Tale"
+          ],
+          "close": [
+            "Handmaid's",
+            "Handmaid"
+          ]
+        }
+      ],
+      "answer": "The Handmaid's Tale"
+    },
+    {
+      "level": 3,
+      "category": "Crossword",
+      "style": "typed",
+      "text": "Far from laid-back: T _ P _ _",
+      "example": "crossword",
+      "parts": [
+        {
+          "accept": [
+            "TYPEA",
+            "TYPE A"
+          ],
+          "reject": [
+            "TYPE B"
+          ],
+          "close": [
+            "YEA"
+          ],
+          "hint": "Fill in the whole answer"
+        }
+      ],
+      "joined": true,
+      "answer": "TYPEA"
+    },
+    {
+      "level": 4,
+      "category": "Art & Lit",
+      "style": "typed",
+      "text": "The first part of a 14th-century epic poem, this work features the Italian author himself being guided through Hell by the Roman poet Virgil",
+      "parts": [
+        {
+          "accept": [
+            "Inferno",
+            "Dante's Inferno",
+            "Divine Comedy",
+            "The Divine Comedy",
+            "Dante's Divine Comedy"
+          ]
+        }
+      ],
+      "answer": "(Dante’s) Inferno"
+    },
+    {
+      "level": 5,
+      "category": "Geography",
+      "style": "multi",
+      "text": "Identify the two countries based on their outlines",
+      "images": [
+        {
+          "src": "img/q/2026-12-28/geography-c2-p001-a-1.webp",
+          "alt": "The outline of a country with a pointed peninsula on its west and a small island off its lower right"
+        },
+        {
+          "src": "img/q/2026-12-28/geography-c2-p001-a-2.webp",
+          "alt": "The outline of a country, smooth on its right side and deeply jagged along its left and bottom coasts"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "France"
+          ]
+        },
+        {
+          "accept": [
+            "South Korea",
+            "Republic of Korea",
+            "S. Korea"
+          ],
+          "reject": [
+            "North Korea",
+            "N Korea"
+          ],
+          "close": [
+            "Korea"
+          ],
+          "hint": "Which Korea?"
+        }
+      ],
+      "order": "fixed",
+      "answer": "France & South Korea"
+    },
+    {
+      "level": 6,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Name this English Premier League team based on their 2025-26 players: Robert Sánchez, Enzo Fernández, and Moisés Caicedo",
+      "parts": [
+        {
+          "accept": [
+            "Chelsea",
+            "Chelsea FC"
+          ]
+        }
+      ],
+      "answer": "Chelsea"
+    },
+    {
+      "level": 7,
+      "category": "Food & Restaurants",
+      "style": "typed",
+      "text": "What flavor are these Fritos?",
+      "images": [
+        {
+          "src": "img/q/2026-12-28/food-c2-p017-a-1.webp",
+          "alt": "A bag of Fritos Flavor Twists corn snacks, its flavour name left off"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Honey BBQ",
+            "Honey Barbecue",
+            "Honey Bar-B-Q"
+          ]
+        }
+      ],
+      "answer": "Honey BBQ",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-28/food-c2-p017-a-2.webp",
+          "alt": "A bag of Fritos Flavor Twists in Honey BBQ flavour"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "label": "#68",
+  "date": "2026-12-25",
+  "prev_date": "2026-12-24",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name the actor based on his filmography: Fantastic Mr. Fox, Hail Caesar, and Ocean’s 11",
+      "parts": [
+        {
+          "accept": [
+            "George Clooney",
+            "Clooney"
+          ],
+          "reject": [
+            "Rooney"
+          ]
+        }
+      ],
+      "answer": "George Clooney"
+    },
+    {
+      "level": 2,
+      "category": "Geography",
+      "style": "typed",
+      "text": "Louisiana borders Texas, Mississippi and what other state?",
+      "parts": [
+        {
+          "accept": [
+            "Arkansas",
+            "AR"
+          ],
+          "reject": [
+            "Kansas"
+          ]
+        }
+      ],
+      "answer": "Arkansas",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-25/geography-c3-p006-a-1.webp",
+          "alt": "A map of the southern U.S. states, with Arkansas north of Louisiana and Mississippi to its east"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "category": "Business",
+      "style": "typed",
+      "text": "In what accounting practice are financial records verified to ensure accuracy and compliance with regulations?",
+      "parts": [
+        {
+          "accept": [
+            "Audit",
+            "Auditing",
+            "Financial audit"
+          ]
+        }
+      ],
+      "answer": "Audit"
+    },
+    {
+      "level": 4,
+      "category": "Food & Restaurants",
+      "style": "typed",
+      "text": "These cream-filled chocolate cakes are covered in marshmallow frosting and coconut flakes",
+      "parts": [
+        {
+          "accept": [
+            "Sno Balls",
+            "Snowballs",
+            "Snow Balls",
+            "Hostess Sno Balls"
+          ],
+          "reject": [
+            "Sno-Caps"
+          ],
+          "close": [
+            "Hostess"
+          ],
+          "hint": "Name the product, not the maker"
+        }
+      ],
+      "answer": "Sno Balls"
+    },
+    {
+      "level": 5,
+      "category": "TV",
+      "style": "typed",
+      "text": "After the success of ‘Drive to Survive’, Netflix premiered this docu-series following the lives of various professional golfers",
+      "parts": [
+        {
+          "accept": [
+            "Full Swing"
+          ]
+        }
+      ],
+      "answer": "Full Swing"
+    },
+    {
+      "level": 6,
+      "category": "Brands & Logos",
+      "style": "multi",
+      "text": "Identify these two grocery store brands",
+      "images": [
+        {
+          "src": "img/q/2026-12-25/brands-c2-p018-a-1.webp",
+          "alt": "A bottle of all-purpose soy sauce with a hexagon emblem, the brand name blanked"
+        },
+        {
+          "src": "img/q/2026-12-25/brands-c2-p018-a-2.webp",
+          "alt": "A net bag of 12 mini cheeses in red wax, the names on the wax and the tag blanked"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Kikkoman"
+          ]
+        },
+        {
+          "accept": [
+            "Babybel",
+            "Mini Babybel"
+          ]
+        }
+      ],
+      "order": "fixed",
+      "answer": "Kikkoman & Babybel",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-25/brands-c2-p018-a-3.webp",
+          "alt": "A bottle of Kikkoman soy sauce"
+        },
+        {
+          "src": "img/q/2026-12-25/brands-c2-p018-a-4.webp",
+          "alt": "A net bag of 12 Mini Babybel cheeses"
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "category": "Sports",
+      "style": "typed",
+      "text": "In what city would you find the European football club Real Betis?",
+      "parts": [
+        {
+          "accept": [
+            "Seville",
+            "Seville, Spain"
+          ]
+        }
+      ],
+      "answer": "Seville"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "label": "#69",
+  "date": "2026-12-26",
+  "prev_date": "2026-12-25",
+  "questions": [
+    {
+      "level": 1,
+      "category": "History",
+      "style": "typed",
+      "text": "What is the name of the racist, local and state legislation that was used to enforce segregation in the South",
+      "parts": [
+        {
+          "accept": [
+            "Jim Crow Laws",
+            "Jim Crow"
+          ]
+        }
+      ],
+      "answer": "Jim Crow Laws"
+    },
+    {
+      "level": 2,
+      "category": "Religion & Culture",
+      "style": "typed",
+      "text": "According to Catholic dogma, what is the place of temporary punishment and purification after death?",
+      "parts": [
+        {
+          "accept": [
+            "Purgatory"
+          ]
+        }
+      ],
+      "answer": "Purgatory"
+    },
+    {
+      "level": 3,
+      "category": "Science",
+      "style": "typed",
+      "text": "Based on this image, what is represented by the red arrow?",
+      "images": [
+        {
+          "src": "img/q/2026-12-26/science-c2-p017-a-1.webp",
+          "alt": "A cutaway globe titled Layers of the Earth, labelled Crust, Outer Core and Inner Core, a red arrow at a blank label"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Mantle",
+            "Upper Mantle",
+            "Lower Mantle"
+          ]
+        }
+      ],
+      "answer": "Mantle",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-26/science-c2-p017-a-2.webp",
+          "alt": "The Layers of the Earth diagram complete, the red arrow pointing at the Mantle label"
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "category": "Toys & Games",
+      "style": "typed",
+      "text": "Identify this board game",
+      "images": [
+        {
+          "src": "img/q/2026-12-26/toys-c2-p009-a-1.webp",
+          "alt": "A folding wooden board with two rows of cups and a long cup at each end, holding blue and brown glass stones"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Mancala",
+            "Kalah"
+          ]
+        }
+      ],
+      "answer": "Mancala"
+    },
+    {
+      "level": 5,
+      "category": "Geography",
+      "style": "typed",
+      "text": "This country’s neighbors include Ethiopia, Tanzania, and Uganda",
+      "parts": [
+        {
+          "accept": [
+            "Kenya"
+          ]
+        }
+      ],
+      "answer": "Kenya"
+    },
+    {
+      "level": 6,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Auburn lost to what team in the 2013 College Football Championship?",
+      "parts": [
+        {
+          "accept": [
+            "Florida State",
+            "FSU",
+            "Florida St",
+            "Florida State Seminoles",
+            "Seminoles",
+            "Florida State University",
+            "Florida State U"
+          ],
+          "reject": [
+            "Florida"
+          ]
+        }
+      ],
+      "answer": "Florida State"
+    },
+    {
+      "level": 7,
+      "category": "Puzzles",
+      "style": "typed",
+      "text": "Identify the famous person represented by the word puzzle: Well Off + Leafy Vegetable + Arid + To act like a baby who won't sleep",
+      "parts": [
+        {
+          "accept": [
+            "Richard Dreyfuss",
+            "Dreyfuss"
+          ],
+          "close": [
+            "Richard"
+          ],
+          "hint": "Give the full name"
+        }
+      ],
+      "answer": "Richard Dreyfuss (Rich + Chard + Dry + Fuss)"
+    }
+  ]
+}

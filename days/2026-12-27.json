@@ -1,0 +1,129 @@
+{
+  "label": "#70",
+  "date": "2026-12-27",
+  "prev_date": "2026-12-26",
+  "questions": [
+    {
+      "level": 1,
+      "category": "General Knowledge",
+      "style": "typed",
+      "text": "What does the acronym ‘SUV’ stand for?",
+      "parts": [
+        {
+          "accept": [
+            "Sport Utility Vehicle",
+            "Sports Utility Vehicle"
+          ]
+        }
+      ],
+      "answer": "Sport Utility Vehicle (Sports Utility Vehicle)"
+    },
+    {
+      "level": 2,
+      "category": "Geography",
+      "style": "typed",
+      "text": "This Asian country is home to the cities of Kabul and Jalalabad, and shares a border with Turkmenistan",
+      "parts": [
+        {
+          "accept": [
+            "Afghanistan"
+          ]
+        }
+      ],
+      "answer": "Afghanistan",
+      "reveal": [
+        {
+          "src": "img/q/2026-12-27/geography-c3-p018-a-1.webp",
+          "alt": "A map of Afghanistan in orange with Kabul starred, bordered by Turkmenistan, Iran, Pakistan and others"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Anfield is home to what football (soccer) team?",
+      "parts": [
+        {
+          "accept": [
+            "Liverpool",
+            "Liverpool FC",
+            "LFC"
+          ]
+        }
+      ],
+      "answer": "Liverpool"
+    },
+    {
+      "level": 4,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name this 2004 movie starring Jim Carrey: After Joel Barish discovers his ex-girlfriend has undergone a procedure to erase all memories of him, he decides to do the same, only to realize he regrets it mid-procedure",
+      "parts": [
+        {
+          "accept": [
+            "Eternal Sunshine of the Spotless Mind",
+            "Eternal Sunshine"
+          ]
+        }
+      ],
+      "answer": "Eternal Sunshine of the Spotless Mind"
+    },
+    {
+      "level": 5,
+      "category": "TV",
+      "style": "typed",
+      "text": "This survival series has participants last in the wilderness as long as they can without knowing when their opponents quit",
+      "parts": [
+        {
+          "accept": [
+            "Alone"
+          ]
+        }
+      ],
+      "answer": "Alone"
+    },
+    {
+      "level": 6,
+      "category": "Mashup",
+      "style": "typed",
+      "text": "Name Mashup: CNN anchor who won Offensive Player of the Year for the Rams",
+      "example": "name",
+      "parts": [
+        {
+          "accept": [
+            "Anderson Cooper Kupp",
+            "Anderson Cooper Cooper Kupp"
+          ],
+          "close": [
+            "Anderson Cooper",
+            "Cooper Kupp"
+          ],
+          "hint": "Mash both names together"
+        }
+      ],
+      "answer": "Anderson Cooper Kupp"
+    },
+    {
+      "level": 7,
+      "category": "Retail & Fashion",
+      "style": "typed",
+      "text": "This Irish fast-fashion retailer, known for its cheap prices, opened its first American store in Boston in 2015",
+      "parts": [
+        {
+          "accept": [
+            "Primark",
+            "Penneys"
+          ],
+          "reject": [
+            "JCPenney",
+            "JC Penney",
+            "J.C. Penney",
+            "J C Penney"
+          ]
+        }
+      ],
+      "answer": "Primark"
+    }
+  ]
+}
