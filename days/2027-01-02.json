@@ -1,0 +1,142 @@
+{
+  "label": "#76",
+  "date": "2027-01-02",
+  "prev_date": "2027-01-01",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name the actor based on their filmography: The Post, Bridge of Spies, and The Green Mile",
+      "parts": [
+        {
+          "accept": [
+            "Tom Hanks",
+            "Hanks"
+          ],
+          "reject": [
+            "Tom Hardy"
+          ]
+        }
+      ],
+      "answer": "Tom Hanks"
+    },
+    {
+      "level": 2,
+      "category": "Geography",
+      "style": "typed",
+      "text": "The tallest mountain in North America, Denali, was renamed this by the Trump administration in January 2025",
+      "images": [
+        {
+          "src": "img/q/2027-01-02/geography-c3-p032-a-1.webp",
+          "alt": "A huge snow-covered peak reflected in a still pond below green hills"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "(Mount) McKinley",
+            "Mount McKinley",
+            "McKinley",
+            "Mt. McKinley"
+          ]
+        }
+      ],
+      "answer": "(Mount) McKinley"
+    },
+    {
+      "level": 3,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Which of these is not a current WNBA team: Mystics, Sparks, Stars",
+      "parts": [
+        {
+          "accept": [
+            "Stars"
+          ],
+          "reject": [
+            "Sparks"
+          ]
+        }
+      ],
+      "answer": "Stars"
+    },
+    {
+      "level": 4,
+      "category": "History",
+      "style": "typed",
+      "text": "This German philosopher is known for his critiques of traditional morality and religion, and his concept of the Übermensch (last name only)",
+      "parts": [
+        {
+          "accept": [
+            "Nietzsche",
+            "Friedrich Nietzsche"
+          ]
+        }
+      ],
+      "answer": "(Friedrich) Nietzsche"
+    },
+    {
+      "level": 5,
+      "category": "Food & Restaurants",
+      "style": "typed",
+      "text": "This fast-food restaurant is known for their Chicken Fingerz, Wings & Things, and Kickin’ Chicken",
+      "parts": [
+        {
+          "accept": [
+            "Zaxby’s"
+          ]
+        }
+      ],
+      "answer": "Zaxby’s"
+    },
+    {
+      "level": 6,
+      "category": "Brands & Logos",
+      "style": "multi",
+      "text": "Identify these two logos",
+      "images": [
+        {
+          "src": "img/q/2027-01-02/brands-c1-n008-b-x1.webp",
+          "alt": "A red oval with a yellow horseshoe, crossed by a blank blue band"
+        },
+        {
+          "src": "img/q/2027-01-02/brands-c1-n008-b-x2.webp",
+          "alt": "A green and gold label shape with a dark green round middle and a small monogram, its lettering removed"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Dickies"
+          ],
+          "reject": [
+            "Dick's"
+          ]
+        },
+        {
+          "accept": [
+            "Perrier"
+          ]
+        }
+      ],
+      "order": "fixed",
+      "answer": "Dickies & Perrier"
+    },
+    {
+      "level": 7,
+      "category": "TV",
+      "style": "typed",
+      "text": "This longtime television host has hosted programs such as ‘America’s Funniest Home Videos’ (2001-2015) and ‘Dancing with the Stars’ (2005-2019)",
+      "parts": [
+        {
+          "accept": [
+            "Tom Bergeron",
+            "Bergeron"
+          ]
+        }
+      ],
+      "answer": "Tom Bergeron"
+    }
+  ]
+}

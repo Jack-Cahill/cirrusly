@@ -1,0 +1,153 @@
+{
+  "label": "#78",
+  "date": "2027-01-04",
+  "prev_date": "2027-01-03",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Language",
+      "style": "typed",
+      "text": "The name of this country in its mother tongue is Nippon",
+      "parts": [
+        {
+          "accept": [
+            "Japan"
+          ]
+        }
+      ],
+      "answer": "Japan"
+    },
+    {
+      "level": 2,
+      "category": "Geography",
+      "style": "match",
+      "text": "Match these states and capitals",
+      "groups": [
+        "Olympia",
+        "Cheyenne",
+        "Helena"
+      ],
+      "items": [
+        {
+          "text": "Washington",
+          "group": 0
+        },
+        {
+          "text": "Montana",
+          "group": 2
+        },
+        {
+          "text": "Wyoming",
+          "group": 1
+        }
+      ],
+      "answer": "Olympia, Washington — Helena, Montana — Cheyenne, Wyoming"
+    },
+    {
+      "level": 3,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Prior to the Kansas City Chiefs, Andy Reid spent 14 seasons as head coach of this NFC team",
+      "parts": [
+        {
+          "accept": [
+            "Philadelphia Eagles",
+            "Eagles",
+            "Philadelphia",
+            "Philly"
+          ]
+        }
+      ],
+      "answer": "Philadelphia Eagles"
+    },
+    {
+      "level": 4,
+      "category": "Technology",
+      "style": "typed",
+      "text": "Google has been releasing this line of smart home products such as thermostats, security cameras, and doorbells since 2014",
+      "parts": [
+        {
+          "accept": [
+            "Nest (Google Nest)",
+            "Nest",
+            "Nest Labs",
+            "Nest Thermostat",
+            "Nest Cam",
+            "Nest Doorbell",
+            "Nest Hub",
+            "Nest Protect",
+            "Google Nest",
+            "Google Nest Thermostat",
+            "Google Nest Cam",
+            "Google Nest Doorbell",
+            "Google Nest Hub"
+          ],
+          "reject": [
+            "Google Home"
+          ]
+        }
+      ],
+      "answer": "Nest (Google Nest)"
+    },
+    {
+      "level": 5,
+      "category": "Science",
+      "style": "typed",
+      "text": "Based on this image, what bone is the purple arrow pointing to?",
+      "images": [
+        {
+          "src": "img/q/2027-01-04/science-c2-p018-b-1.webp",
+          "alt": "A lower-leg skeleton labelled Femur, Tibia, Talus and more, with a purple arrow at the thin unlabelled bone"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Fibula",
+            "Calf bone"
+          ]
+        }
+      ],
+      "answer": "Fibula"
+    },
+    {
+      "level": 6,
+      "category": "Puzzles",
+      "style": "typed",
+      "text": "Solve this rebus puzzle",
+      "example": "rebus",
+      "images": [
+        {
+          "src": "img/q/2027-01-04/puzzles-c2-p009-a-1.webp",
+          "alt": "The letters FAREDCE in a row"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Red in the Face",
+            "Red-faced"
+          ]
+        }
+      ],
+      "answer": "Red in the Face"
+    },
+    {
+      "level": 7,
+      "category": "Food & Restaurants",
+      "style": "typed",
+      "text": "These dunkable cookies from Trader Joe’s are chocolate chip cookie on one side and coated in chocolate on the other",
+      "parts": [
+        {
+          "accept": [
+            "Dunkers",
+            "Chocolate Chip Cookie Dunkers",
+            "Cookie Dunkers",
+            "Trader Joe’s Dunkers"
+          ]
+        }
+      ],
+      "answer": "Dunkers (Chocolate Chip Cookie Dunkers)"
+    }
+  ]
+}

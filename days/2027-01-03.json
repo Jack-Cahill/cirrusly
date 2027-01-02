@@ -1,0 +1,139 @@
+{
+  "label": "#77",
+  "date": "2027-01-03",
+  "prev_date": "2027-01-02",
+  "questions": [
+    {
+      "level": 1,
+      "category": "General Knowledge",
+      "style": "typed",
+      "text": "What does “GMO” stand for?",
+      "parts": [
+        {
+          "accept": [
+            "Genetically Modified Organism"
+          ]
+        }
+      ],
+      "answer": "Genetically Modified Organism"
+    },
+    {
+      "level": 2,
+      "category": "TV",
+      "style": "typed",
+      "text": "This reality TV series from A&E follows the career of Duane Chapman as he and his family pursue fugitives on the run from the law",
+      "parts": [
+        {
+          "accept": [
+            "Dog the Bounty Hunter"
+          ]
+        }
+      ],
+      "answer": "Dog the Bounty Hunter"
+    },
+    {
+      "level": 3,
+      "category": "Crossword",
+      "style": "typed",
+      "text": "“O Canada” and others: _ N _ _ E _ S",
+      "example": "crossword",
+      "parts": [
+        {
+          "accept": [
+            "ANTHEMS"
+          ],
+          "close": [
+            "ATHM"
+          ],
+          "hint": "Fill in the whole answer"
+        }
+      ],
+      "joined": true,
+      "answer": "ANTHEMS"
+    },
+    {
+      "level": 4,
+      "category": "Movies",
+      "style": "typed",
+      "text": "Name this 2019 movie: A fading TV star and a stunt double navigate the changing industry as their lives intersect with Sharon Tate and the Manson Family",
+      "parts": [
+        {
+          "accept": [
+            "Once Upon a Time in Hollywood"
+          ]
+        }
+      ],
+      "answer": "Once Upon a Time in Hollywood"
+    },
+    {
+      "level": 5,
+      "category": "Geography",
+      "style": "typed",
+      "text": "Name the national park based on the image",
+      "images": [
+        {
+          "src": "img/q/2027-01-03/geography-c2-p014-a-1.webp",
+          "alt": "A huge hot spring seen from above: deep blue in the middle, ringed with green and bright orange streaks"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Yellowstone National Park",
+            "Yellowstone",
+            "Yellowstone Park"
+          ],
+          "close": [
+            "Grand Prismatic Spring",
+            "Grand Prismatic"
+          ],
+          "hint": "Name the park"
+        }
+      ],
+      "answer": "Yellowstone National Park"
+    },
+    {
+      "level": 6,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Which American sports team has this character as its mascot?",
+      "images": [
+        {
+          "src": "img/q/2027-01-03/sports-c2-p034-a-1.webp",
+          "alt": "A yellow mountain lion mascot in a leather jacket rides a motorcycle across a basketball court before a crowd"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Denver Nuggets",
+            "Nuggets"
+          ],
+          "close": [
+            "Denver"
+          ],
+          "hint": "Add the team name"
+        }
+      ],
+      "answer": "Denver Nuggets"
+    },
+    {
+      "level": 7,
+      "category": "Toys & Games",
+      "style": "typed",
+      "text": "What is the name of the video game series that includes characters such as Ness, Lucas, and Mr. Saturn?",
+      "parts": [
+        {
+          "accept": [
+            "EarthBound",
+            "Mother",
+            "Mother 2",
+            "Mother 3",
+            "EarthBound Beginnings"
+          ]
+        }
+      ],
+      "answer": "EarthBound"
+    }
+  ]
+}

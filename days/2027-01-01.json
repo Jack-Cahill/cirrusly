@@ -1,0 +1,163 @@
+{
+  "label": "#75",
+  "date": "2027-01-01",
+  "prev_date": "2026-12-31",
+  "questions": [
+    {
+      "level": 1,
+      "category": "Science",
+      "style": "typed",
+      "text": "Produced by the Soviet Union, this artificial Earth satellite was the first to ever enter Earth’s orbit",
+      "parts": [
+        {
+          "accept": [
+            "Sputnik",
+            "Sputnik 1",
+            "Sputnik I"
+          ],
+          "reject": [
+            "Sputnik II",
+            "Sputnik III"
+          ]
+        }
+      ],
+      "answer": "Sputnik (1)"
+    },
+    {
+      "level": 2,
+      "category": "Religion & Culture",
+      "style": "typed",
+      "text": "Known for traditional arts like carving, weaving, and moko (tattooing), the Maori arrived in which country (modern-day name) by canoe around 1300 CE?",
+      "parts": [
+        {
+          "accept": [
+            "New Zealand",
+            "NZ",
+            "Aotearoa",
+            "Aotearoa New Zealand"
+          ]
+        }
+      ],
+      "answer": "New Zealand"
+    },
+    {
+      "level": 3,
+      "category": "Retail & Fashion",
+      "style": "typed",
+      "text": "This Swedish fast-fashion retailer has stores in about 70 markets, including hundreds of locations in the United States",
+      "parts": [
+        {
+          "accept": [
+            "H&M",
+            "HM",
+            "Hennes & Mauritz"
+          ]
+        }
+      ],
+      "answer": "H&M"
+    },
+    {
+      "level": 4,
+      "category": "Art & Lit",
+      "style": "typed",
+      "text": "Identify the artist who created this piece",
+      "images": [
+        {
+          "src": "img/q/2027-01-01/art-c2-p017-b-1.webp",
+          "alt": "A fresco of robed philosophers gathered under grand arches, two central figures walking forward"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Raphael",
+            "Rafael",
+            "Raffaello",
+            "Raffaello Sanzio",
+            "Raphael Sanzio"
+          ]
+        }
+      ],
+      "answer": "Raphael"
+    },
+    {
+      "level": 5,
+      "category": "Geography",
+      "style": "typed",
+      "text": "Name the U.S. national park based on these images",
+      "images": [
+        {
+          "src": "img/q/2027-01-01/geography-c3-p015-b-1.webp",
+          "alt": "Rows of eroded, pointed hills striped in grey, tan and pink, stretching out to a plain"
+        },
+        {
+          "src": "img/q/2027-01-01/geography-c3-p015-b-2.webp",
+          "alt": "Two hikers on a dusty trail toward pale, jagged eroded cliffs and spires, under a blue sky"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Badlands National Park",
+            "Badlands",
+            "Badlands NP"
+          ]
+        }
+      ],
+      "answer": "Badlands National Park"
+    },
+    {
+      "level": 6,
+      "category": "Sports",
+      "style": "typed",
+      "text": "Before 1997, the Washington Wizards were known as the Washington what?",
+      "parts": [
+        {
+          "accept": [
+            "Bullets",
+            "Washington Bullets"
+          ]
+        }
+      ],
+      "answer": "Bullets"
+    },
+    {
+      "level": 7,
+      "category": "News & Celebs",
+      "style": "multi",
+      "text": "Identify the two celebrities mashed-up in this image",
+      "images": [
+        {
+          "src": "img/q/2027-01-01/celebs-c2-p003-a-1.webp",
+          "alt": "A blended face: a stubbly, smirking face on a young man in a dark suit with beaded shoulders"
+        }
+      ],
+      "parts": [
+        {
+          "accept": [
+            "Jack Black",
+            "Black"
+          ]
+        },
+        {
+          "accept": [
+            "Jacob Elordi",
+            "Elordi"
+          ]
+        }
+      ],
+      "order": "any",
+      "answer": "Jack Black & Jacob Elordi",
+      "reveal": [
+        {
+          "src": "img/q/2027-01-01/celebs-c2-p003-a-2.webp",
+          "alt": "Jack Black with shaggy hair and a beard, in a checked shirt"
+        },
+        {
+          "src": "img/q/2027-01-01/celebs-c2-p003-a-3.webp",
+          "alt": "Jacob Elordi in a dark suit with beaded shoulders"
+        }
+      ]
+    }
+  ]
+}
